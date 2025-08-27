@@ -1,0 +1,20 @@
+---------------------------------------------------------------------------
+                                                     |AlexNet| VGG |ResNet|
+-----------------------------------------------------|-------|-----|------|
+agree on Dog_01 breed                                |  No   | No  |  No  |
+-----------------------------------------------------|-------|-----|------|
+classify Dog_01 and Dog_02 as same breed             |  No   | No  |No    |
+-----------------------------------------------------| ------|-----|------|
+correctly classify tiger_01 and coffee_01 as NOT dogs|  Yes  |No   |Yes   |
+-----------------------------------------------------|-------|-----|------|
+performed best                                       |  yes  |  No | No   |
+---------------------------------------------------------------------------
+
+
+
+- Both AlexNet and ResNet correctly identified dog vs. not-dog images but failed at breed classification
+- VGG misclassified one dog as not-dog and also failed on breed classification
+- None of the models got the dog breeds correct, but AlexNet performed best for the first objective
+
+""“Overall observation: All models struggled with dog breed classification, indicating that pre-trained 
+CNNs may require fine-tuning or more data to accurately distinguish between similar dog breeds.”""
